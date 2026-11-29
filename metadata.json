@@ -1,0 +1,6 @@
+{
+  "name": "Rheivatech",
+  "description": "Continental technology sovereignty, software platforms, AI infrastructure, and industrial architectures built for Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
