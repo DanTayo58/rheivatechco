@@ -1,7 +1,7 @@
 /* script.js - Interactive features for Rheivatech */
 
 const NEW_LOGO_PATH = "assets/aistudio/logo1_5f9b925b.png";
-const OVRAXHR_URL = "https://ai.studio/apps/42eab255-eb52-4f06-8eec-f55b8fa82a7b";
+const OVRAXHR_URL = "https://ais-pre-ald2fqdrttfofrrt2zx6sg-335516679751.europe-west1.run.app/";
 
 /* =========================================================================
    FOUNDING COLLECTIVE REGISTRY
